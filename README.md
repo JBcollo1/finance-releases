@@ -194,3 +194,15 @@ The application looks for a new version when it starts, at most once a day. You 
 - **Optional six-digit PIN.** With a PIN, the application locks when you leave it or stop using it, and repeated wrong attempts must wait longer. Without one, anyone using your unlocked device can open the records, so keep a screen lock.
 - **Private screens on Android.** The system blocks screenshots of the application.
 - **Little network use.** The application contacts GitHub to look for updates and sends no records with that request. GitHub sees your IP address, as with any download. Backup delivery is off until you set it up.
+
+## Backups and administrator access
+
+- Make a backup yourself or choose how often it happens. Scheduled backups run while the workspace is open.
+- Each backup is encrypted and checked. Keep copies on another device.
+- Restore on a new installation with the backup file and the recovery password that applied when it was made.
+- Optionally, send a copy of each backup to a computer you trust over a private network. If that computer is off, the backup waits and is sent later. Its operator must set up the receiver and give you a private token.
+
+**Administrator access** lets one trusted person open an owner's delivered backups and read the reports on a desktop computer. It starts only after the owner approves a pairing code.
+
+> [!WARNING]
+> Pair only with someone you trust. The administrator can read all of the workspace's records. Stopping delivery later does not take back copies they already have.
