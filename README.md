@@ -127,3 +127,46 @@ The same features fit a narrow screen. These images show the phone layout, captu
 | Dashboard | Collections | Payments | Vehicle |
 | --- | --- | --- | --- |
 | ![Phone dashboard](images/phone/dashboard.png) | ![Phone collections](images/phone/collections.png) | ![Phone payments](images/phone/payments.png) | ![Phone vehicle profile](images/phone/vehicle-profile.png) |
+
+## Install
+
+| Platform | Requirements | Package |
+| --- | --- | --- |
+| Android | Android 7.0 or later | [vehicle-finance-1.0.0-android.apk](https://github.com/JBcollo1/finance-releases/releases/latest/download/vehicle-finance-1.0.0-android.apk) (76 MB) |
+| Linux | 64-bit Intel or AMD computer with Ubuntu, Debian or a related system | [vehicle-finance-1.0.0-linux-x64.deb](https://github.com/JBcollo1/finance-releases/releases/latest/download/vehicle-finance-1.0.0-linux-x64.deb) (12 MB) |
+| Windows | Not available yet | |
+
+Version 1.0.0 was tested on a Pixel 8a with Android 17 and on Ubuntu 26.04. Other devices and versions should work but have not been checked.
+
+### Android
+
+1. Open the download link on the phone, then open the downloaded file.
+2. If Android asks, allow your browser or file manager to install applications.
+3. Confirm the installation. Play Protect may scan the file first.
+
+### Linux
+
+```sh
+cd ~/Downloads
+sudo apt install ./vehicle-finance-1.0.0-linux-x64.deb
+```
+
+Open **Vehicle Finance** from the application menu, or run `vehicle-finance`. The computer needs a password store that supports Secret Service, such as GNOME Keyring.
+
+### Check a download
+
+`SHA256SUMS` in the [latest release](https://github.com/JBcollo1/finance-releases/releases/latest) lists the expected checksum of each package. On Linux, with the packages and that file in one folder:
+
+```sh
+sha256sum --ignore-missing -c SHA256SUMS
+```
+
+The Android package is signed with a certificate that has this SHA-256 fingerprint:
+
+```text
+E0:14:F8:CF:0F:F5:1F:C2:B4:57:13:2C:83:B4:F9:86:62:BA:D2:2A:D9:37:99:76:4F:8C:B4:83:90:BD:44:0D
+```
+
+### Updates
+
+The application looks for a new version when it starts, at most once a day. You can also open **Security settings → Check for updates**. It accepts only release information signed with the Vehicle Finance release key, and checks each package before keeping it. Nothing is installed without your confirmation. Make a backup before you update.
