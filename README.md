@@ -206,3 +206,29 @@ The application looks for a new version when it starts, at most once a day. You 
 
 > [!WARNING]
 > Pair only with someone you trust. The administrator can read all of the workspace's records. Stopping delivery later does not take back copies they already have.
+
+## Current limits
+
+- One owner workspace per installation. Two devices do not synchronize with each other.
+- M-PESA payments are typed in. The application does not connect to M-PESA.
+- There is no driver login, GPS tracking or loan tracking.
+- Reports show recorded cash flow and a limited operating result, not full accounting profit.
+- Amounts are in Kenya shillings only, and the application is in English.
+- Windows is not available yet.
+
+## Questions
+
+**Does it work without internet?**
+Yes. Only update checks, downloads and backup delivery need a connection.
+
+**Can I move to a new phone or computer?**
+Yes. Make a backup, copy the file to the new device, install the application and choose **Restore from backup**.
+
+**I forgot my PIN. What now?**
+Choose **Forgot PIN?** on the lock screen and use your recovery password.
+
+**Will uninstalling delete my records?**
+On Android, yes, so make a backup and copy it off the phone first. On Linux, removing the package leaves the records in your home folder.
+
+**Is the source code available?**
+No. This repository contains only the released packages and this guide.
