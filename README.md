@@ -119,3 +119,11 @@ Find days that still need a status, and open any day to see each vehicle.
 ### Existing records
 
 Import vehicles, drivers, payments, expenses and other history from Excel or CSV templates. Each row is checked and reviewed before it is saved. You can also enter opening balances for debts that began before you installed the application.
+
+### On a phone
+
+The same features fit a narrow screen. These images show the phone layout, captured at phone size on a computer because the Android application blocks screenshots to protect your records.
+
+| Dashboard | Collections | Payments | Vehicle |
+| --- | --- | --- | --- |
+| ![Phone dashboard](images/phone/dashboard.png) | ![Phone collections](images/phone/collections.png) | ![Phone payments](images/phone/payments.png) | ![Phone vehicle profile](images/phone/vehicle-profile.png) |
