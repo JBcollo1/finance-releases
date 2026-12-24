@@ -170,3 +170,17 @@ E0:14:F8:CF:0F:F5:1F:C2:B4:57:13:2C:83:B4:F9:86:62:BA:D2:2A:D9:37:99:76:4F:8C:B4
 ### Updates
 
 The application looks for a new version when it starts, at most once a day. You can also open **Security settings → Check for updates**. It accepts only release information signed with the Vehicle Finance release key, and checks each package before keeping it. Nothing is installed without your confirmation. Make a backup before you update.
+
+## Get started
+
+![First screen, with the recovery password and optional PIN](images/desktop/setup.png)
+
+1. **Create your workspace.** Choose a recovery password of at least 16 characters. Write it down and keep it away from the device. A PIN is optional.
+2. **Add a vehicle.** Enter its registration and the first day you want to track.
+3. **Add a driver and a daily rate.** Assign the driver to the vehicle.
+4. **Review the day.** In **Collections**, mark the vehicle as operating and confirm the amount.
+5. **Record the payment.** Enter what you received and check the summary before saving it.
+6. **Set up backups.** Open **Security settings → Backup and Recovery** and make the first one.
+
+> [!IMPORTANT]
+> Nobody can reset your recovery password. If you lose both the device and this password, the records cannot be recovered.
