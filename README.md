@@ -184,3 +184,13 @@ The application looks for a new version when it starts, at most once a day. You 
 
 > [!IMPORTANT]
 > Nobody can reset your recovery password. If you lose both the device and this password, the records cannot be recovered.
+
+## Privacy and security
+
+![Security settings](images/desktop/settings.png)
+
+- **No account and no cloud database.** There is nothing to sign in to. Records stay on your device unless you make a backup, export a report or turn on delivery to a receiver.
+- **Encrypted records.** The database and its backups are encrypted. The key is kept in the protected storage of Android or Linux.
+- **Optional six-digit PIN.** With a PIN, the application locks when you leave it or stop using it, and repeated wrong attempts must wait longer. Without one, anyone using your unlocked device can open the records, so keep a screen lock.
+- **Private screens on Android.** The system blocks screenshots of the application.
+- **Little network use.** The application contacts GitHub to look for updates and sends no records with that request. GitHub sees your IP address, as with any download. Backup delivery is off until you set it up.
