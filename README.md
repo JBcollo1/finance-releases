@@ -43,3 +43,79 @@ The application never turns a missing record into a debt. A driver owes money on
 - An administrator who needs read-only reports from several owners, with each owner's permission
 
 Amounts are in Kenya shillings and dates follow Nairobi time.
+
+## Features
+
+The screenshots come from version 1.0.0. Every name, registration and amount in them is invented.
+
+### Daily collections
+
+![Daily collections with confirmed, unassessed and broken-down vehicles](images/desktop/collections.png)
+
+- See the whole fleet for any day, with what is expected, confirmed, paid and still owed
+- Mark a vehicle as operating or not operating, and confirm several days together
+- Collections run Monday to Saturday. Sundays, the public holidays you enter, and days off the road are left out
+- Change a vehicle's daily rate from a chosen date without altering confirmed days
+
+### Payments and driver debts
+
+![Payments with totals and the balance of each driver](images/desktop/payments.png)
+
+- Record full, partial and late payments, with an optional M-PESA reference. A repeated reference is refused
+- Review where the money goes before it is saved. A surplus can clear older debts, oldest first, or stay unallocated
+- Keep the debts of drivers who have left
+- Waive all or part of a debt, with a reason, without counting it as cash
+- Correct mistakes and see which other records are affected first
+
+![Review of a payment before it is saved](images/desktop/payment-review.png)
+
+### Vehicles and drivers
+
+![Vehicle profile with its rate, driver, daily chart and history](images/desktop/vehicle-profile.png)
+
+- Keep each vehicle's rate, driver and collection history together
+- Replace a driver without losing who was responsible on earlier days
+- Archive vehicles and drivers while keeping their records
+
+### Maintenance and downtime
+
+![Maintenance history and upcoming services](images/desktop/maintenance.png)
+
+- Record servicing, breakdowns, repairs, accidents, tyre work and inspections
+- Exclude the days a vehicle was off the road, after reviewing the effect on collections
+- Plan the next service and see an estimate of the collections lost to downtime
+
+### Expenses and suppliers
+
+![Expenses with incurred, paid and outstanding totals](images/desktop/expenses.png)
+
+- Record bills for repairs, parts, labour, tyres, insurance, licences and more, as one total or itemized
+- Pay suppliers in instalments and see what is still payable
+- Charge a driver for all or part of a repair they caused, separately from daily collections
+
+### Calendar
+
+![Financial calendar with the status of each day](images/desktop/calendar.png)
+
+Find days that still need a status, and open any day to see each vehicle.
+
+### Reminders
+
+![Notifications with overdue collections and an expired inspection](images/desktop/notifications.png)
+
+- Reminders for unconfirmed days, arrears, supplier bills, services, insurance, licences and inspections
+- Snooze, dismiss or complete a reminder
+- Device notifications use general text and never show names, vehicles or amounts
+
+### Reports
+
+![Monthly report with cash flow and a daily chart](images/desktop/reports.png)
+
+- Reports by day, week, month, quarter, year or your own dates
+- Compare vehicles, and review drivers, expenses, suppliers and maintenance
+- Export to PDF, Excel or CSV
+- Gaps in the records are shown, so an incomplete month is not mistaken for a poor one
+
+### Existing records
+
+Import vehicles, drivers, payments, expenses and other history from Excel or CSV templates. Each row is checked and reviewed before it is saved. You can also enter opening balances for debts that began before you installed the application.
