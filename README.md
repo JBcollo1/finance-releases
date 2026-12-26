@@ -10,16 +10,54 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JBcollo1/finance-releases/releases/latest/download/vehicle-finance-1.0.0-android.apk"><b>Download for Android</b></a>
+  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.4/vehicle-finance-1.0.4-android.apk"><b>Download for Android</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/JBcollo1/finance-releases/releases/latest/download/vehicle-finance-1.0.0-linux-x64.deb"><b>Download for Linux</b></a>
+  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.4/vehicle-finance-1.0.4-linux-x64.deb"><b>Download for Linux</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/JBcollo1/finance-releases/releases/latest"><b>Latest release</b></a>
 </p>
 
-![Dashboard with today's takings, fleet status, outstanding debts and reminders](images/desktop/dashboard.png)
+![Dashboard with the money left, where the money went and a weekly comparison](images/desktop/dashboard.png)
 
 This repository holds the official application packages. The source code is kept in a private repository.
+
+## What's new
+
+### 1.0.4
+
+- **Money left.** The dashboard starts with what drivers paid you, minus the expenses you paid. Choose this month, last month, this year or all time.
+- **Where the money went.** A ring shows how much you kept and how much went to repairs and other costs. A bar graph compares money received with expenses paid, week by week or month by month.
+- **Bills you still have to pay** are shown apart and are not taken off until you pay them.
+- **One form for an expense and its payment.** It asks whether you paid all of it, part of it or not yet.
+- **Updates download in the background** while you use other pages or other apps, and continue after a lost connection. This works from 1.0.4 on. When updating from an older version, keep the page open and the screen on.
+
+Your records, PIN, backups and settings stay as they are.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+**1.0.3**
+
+- Record a day on one screen: what was owed, what was paid, done. The amount owed can differ for a single day.
+- See every day of the month on the driver's and vehicle's page, tap one to fix it, and undo a change.
+- A blank day never becomes a debt by itself. The application asks what extra money is for.
+- Correct a vehicle's start date and keep the money already paid.
+- Compare a spreadsheet with the application and see each difference.
+- **More → Help and what's new** explains the everyday jobs.
+
+**1.0.2**
+
+- Quick import lists every day in the file, with what was due and which money paid it.
+- Each payment covers its own day first. Extra money goes to days still owed.
+
+**1.0.1**
+
+- Quick import for ordinary Excel or CSV lists of dates and amounts.
+- Delete a vehicle that was added by mistake, if it has no records.
+
+</details>
+
+All versions are on the [releases page](https://github.com/JBcollo1/finance-releases/releases).
 
 ## What it does
 
@@ -46,7 +84,13 @@ Amounts are in Kenya shillings and dates follow Nairobi time.
 
 ## Features
 
-The screenshots come from version 1.0.0. Every name, registration and amount in them is invented.
+The dashboard pictures show version 1.0.4. The others come from version 1.0.0, so some screens now look different. Every name, registration and amount in them is invented.
+
+### Dashboard
+
+- See the money left for a month, a year or all time
+- See where the money went, and compare periods in a graph
+- Open the payments or expenses behind a figure
 
 ### Daily collections
 
@@ -61,8 +105,10 @@ The screenshots come from version 1.0.0. Every name, registration and amount in 
 
 ![Payments with totals and the balance of each driver](images/desktop/payments.png)
 
+- Record a day on one screen: what was owed and what was paid
+- See every day of the month on the driver's page, and tap one to fix it
 - Record full, partial and late payments, with an optional M-PESA reference. A repeated reference is refused
-- Review where the money goes before it is saved. A surplus can clear older debts, oldest first, or stay unallocated
+- Review where the money goes before it is saved. Extra money can clear older debts, oldest first, or be kept for later
 - Keep the debts of drivers who have left
 - Waive all or part of a debt, with a reason, without counting it as cash
 - Correct mistakes and see which other records are affected first
@@ -90,6 +136,7 @@ The screenshots come from version 1.0.0. Every name, registration and amount in 
 ![Expenses with incurred, paid and outstanding totals](images/desktop/expenses.png)
 
 - Record bills for repairs, parts, labour, tyres, insurance, licences and more, as one total or itemized
+- Say whether you paid all, part or none of a bill when you add it
 - Pay suppliers in instalments and see what is still payable
 - Charge a driver for all or part of a repair they caused, separately from daily collections
 
@@ -118,7 +165,7 @@ Find days that still need a status, and open any day to see each vehicle.
 
 ### Existing records
 
-Import vehicles, drivers, payments, expenses and other history from Excel or CSV templates. Each row is checked and reviewed before it is saved. You can also enter opening balances for debts that began before you installed the application.
+**Quick import** reads an ordinary Excel or CSV list of dates and amounts. It shows every day for you to check, then compares its total with your file. **Advanced import** brings in vehicles, drivers, payments, expenses and other history from templates. Nothing is saved until you approve it. You can also enter opening balances for debts that began before you installed the application.
 
 ### On a phone
 
@@ -132,8 +179,8 @@ The same features fit a narrow screen. These images show the phone layout, captu
 
 | Platform | Requirements | Package |
 | --- | --- | --- |
-| Android | Android 7.0 or later | [vehicle-finance-1.0.0-android.apk](https://github.com/JBcollo1/finance-releases/releases/latest/download/vehicle-finance-1.0.0-android.apk) (76 MB) |
-| Linux | 64-bit Intel or AMD computer with Ubuntu, Debian or a related system | [vehicle-finance-1.0.0-linux-x64.deb](https://github.com/JBcollo1/finance-releases/releases/latest/download/vehicle-finance-1.0.0-linux-x64.deb) (12 MB) |
+| Android | Android 7.0 or later | [vehicle-finance-1.0.4-android.apk](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.4/vehicle-finance-1.0.4-android.apk) (77 MB) |
+| Linux | 64-bit Intel or AMD computer with Ubuntu, Debian or a related system | [vehicle-finance-1.0.4-linux-x64.deb](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.4/vehicle-finance-1.0.4-linux-x64.deb) (12 MB) |
 | Windows | Not available yet | |
 
 Version 1.0.0 was tested on a Pixel 8a with Android 17 and on Ubuntu 26.04. Other devices and versions should work but have not been checked.
@@ -148,7 +195,7 @@ Version 1.0.0 was tested on a Pixel 8a with Android 17 and on Ubuntu 26.04. Othe
 
 ```sh
 cd ~/Downloads
-sudo apt install ./vehicle-finance-1.0.0-linux-x64.deb
+sudo apt install ./vehicle-finance-1.0.4-linux-x64.deb
 ```
 
 Open **Vehicle Finance** from the application menu, or run `vehicle-finance`. The computer needs a password store that supports Secret Service, such as GNOME Keyring.
@@ -169,7 +216,9 @@ E0:14:F8:CF:0F:F5:1F:C2:B4:57:13:2C:83:B4:F9:86:62:BA:D2:2A:D9:37:99:76:4F:8C:B4
 
 ### Updates
 
-The application looks for a new version when it starts, at most once a day. You can also open **Security settings → Check for updates**. It accepts only release information signed with the Vehicle Finance release key, and checks each package before keeping it. Nothing is installed without your confirmation. Make a backup before you update.
+The application looks for a new version when it starts, at most once a day. You can also open **Security settings → Check for updates**. It accepts only release information signed with the Vehicle Finance release key, and checks each package before keeping it. Nothing is installed without your confirmation.
+
+Make a backup first, and install over the existing application. On Android, uninstalling it deletes the records on the phone.
 
 ## Get started
 
@@ -178,8 +227,8 @@ The application looks for a new version when it starts, at most once a day. You 
 1. **Create your workspace.** Choose a recovery password of at least 16 characters. Write it down and keep it away from the device. A PIN is optional.
 2. **Add a vehicle.** Enter its registration and the first day you want to track.
 3. **Add a driver and a daily rate.** Assign the driver to the vehicle.
-4. **Review the day.** In **Collections**, mark the vehicle as operating and confirm the amount.
-5. **Record the payment.** Enter what you received and check the summary before saving it.
+4. **Record the day.** Open **Payments → Record payment**. Choose the driver and the day, check what was owed, enter what was paid and tap **Save day**.
+5. **Add your expenses.** In **Expenses**, enter the bill and say whether you paid it.
 6. **Set up backups.** Open **Security settings → Backup and Recovery** and make the first one.
 
 > [!IMPORTANT]
