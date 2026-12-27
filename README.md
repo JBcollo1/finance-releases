@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.4/vehicle-finance-1.0.4-android.apk"><b>Download for Android</b></a>
+  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.5/vehicle-finance-1.0.5-android.apk"><b>Download for Android</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.4/vehicle-finance-1.0.4-linux-x64.deb"><b>Download for Linux</b></a>
+  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.5/vehicle-finance-1.0.5-linux-x64.deb"><b>Download for Linux</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/JBcollo1/finance-releases/releases/latest"><b>Latest release</b></a>
 </p>
@@ -23,18 +23,29 @@ This repository holds the official application packages. The source code is kept
 
 ## What's new
 
-### 1.0.4
+### 1.0.5
+
+- **Public holidays with their own amount.** Enter what drivers send on each holiday, and change it whenever you need to. If one driver sent something different, change it on that day.
+- **Record money on any holiday.** It becomes a debt only when you say that money was due.
+- **A short tour** shows how the application works. You can skip it, and open it again from **More → Help and what's new**.
+- **First steps for new owners.** The list ticks itself off, from the first vehicle to the first recorded day.
+- **Reminders.** The application explains them, then asks whether you want notifications on the device.
+
+> [!IMPORTANT]
+> Make a backup before you update. Version 1.0.4 and older cannot open records or backups from 1.0.5. If you use administrator access, update that computer as well.
+
+Your records, PIN, backups and settings stay as they are.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+**1.0.4**
 
 - **Money left.** The dashboard starts with what drivers paid you, minus the expenses you paid. Choose this month, last month, this year or all time.
 - **Where the money went.** A ring shows how much you kept and how much went to repairs and other costs. A bar graph compares money received with expenses paid, week by week or month by month.
 - **Bills you still have to pay** are shown apart and are not taken off until you pay them.
 - **One form for an expense and its payment.** It asks whether you paid all of it, part of it or not yet.
 - **Updates download in the background** while you use other pages or other apps, and continue after a lost connection. This works from 1.0.4 on. When updating from an older version, keep the page open and the screen on.
-
-Your records, PIN, backups and settings stay as they are.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 **1.0.3**
 
@@ -84,7 +95,7 @@ Amounts are in Kenya shillings and dates follow Nairobi time.
 
 ## Features
 
-The dashboard pictures show version 1.0.4. The others come from version 1.0.0, so some screens now look different. Every name, registration and amount in them is invented.
+The tour pictures show version 1.0.5 and the dashboard pictures version 1.0.4. The others come from version 1.0.0, so some screens now look different. Every name, registration and amount in them is invented.
 
 ### Dashboard
 
@@ -98,7 +109,8 @@ The dashboard pictures show version 1.0.4. The others come from version 1.0.0, s
 
 - See the whole fleet for any day, with what is expected, confirmed, paid and still owed
 - Mark a vehicle as operating or not operating, and confirm several days together
-- Collections run Monday to Saturday. Sundays, the public holidays you enter, and days off the road are left out
+- Collections run Monday to Saturday. Sundays and days off the road are left out
+- Enter public holidays with **Public holidays**, each with its own amount or with nothing due
 - Change a vehicle's daily rate from a chosen date without altering confirmed days
 
 ### Payments and driver debts
@@ -179,8 +191,8 @@ The same features fit a narrow screen. These images show the phone layout, captu
 
 | Platform | Requirements | Package |
 | --- | --- | --- |
-| Android | Android 7.0 or later | [vehicle-finance-1.0.4-android.apk](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.4/vehicle-finance-1.0.4-android.apk) (77 MB) |
-| Linux | 64-bit Intel or AMD computer with Ubuntu, Debian or a related system | [vehicle-finance-1.0.4-linux-x64.deb](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.4/vehicle-finance-1.0.4-linux-x64.deb) (12 MB) |
+| Android | Android 7.0 or later | [vehicle-finance-1.0.5-android.apk](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.5/vehicle-finance-1.0.5-android.apk) (77 MB) |
+| Linux | 64-bit Intel or AMD computer with Ubuntu, Debian or a related system | [vehicle-finance-1.0.5-linux-x64.deb](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.5/vehicle-finance-1.0.5-linux-x64.deb) (12 MB) |
 | Windows | Not available yet | |
 
 Version 1.0.0 was tested on a Pixel 8a with Android 17 and on Ubuntu 26.04. Other devices and versions should work but have not been checked.
@@ -195,7 +207,7 @@ Version 1.0.0 was tested on a Pixel 8a with Android 17 and on Ubuntu 26.04. Othe
 
 ```sh
 cd ~/Downloads
-sudo apt install ./vehicle-finance-1.0.4-linux-x64.deb
+sudo apt install ./vehicle-finance-1.0.5-linux-x64.deb
 ```
 
 Open **Vehicle Finance** from the application menu, or run `vehicle-finance`. The computer needs a password store that supports Secret Service, such as GNOME Keyring.
@@ -223,6 +235,10 @@ Make a backup first, and install over the existing application. On Android, unin
 ## Get started
 
 ![First screen, with the recovery password and optional PIN](images/desktop/setup.png)
+
+New owners see this tour first:
+
+![Three pages of the tour: finding your way, recording a day and days that are different](images/phone/tour.png)
 
 1. **Create your workspace.** Choose a recovery password of at least 16 characters. Write it down and keep it away from the device. A PIN is optional.
 2. **Add a vehicle.** Enter its registration and the first day you want to track.
