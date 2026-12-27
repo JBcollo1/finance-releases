@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.5/vehicle-finance-1.0.5-android.apk"><b>Download for Android</b></a>
+  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.6/vehicle-finance-1.0.6-android.apk"><b>Download for Android</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.5/vehicle-finance-1.0.5-linux-x64.deb"><b>Download for Linux</b></a>
+  <a href="https://github.com/JBcollo1/finance-releases/releases/download/v1.0.6/vehicle-finance-1.0.6-linux-x64.deb"><b>Download for Linux</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/JBcollo1/finance-releases/releases/latest"><b>Latest release</b></a>
 </p>
@@ -23,21 +23,30 @@ This repository holds the official application packages. The source code is kept
 
 ## What's new
 
-### 1.0.5
+### 1.0.6
+
+- **A new look.** Glass cards over soft light, a full-width scene on the dashboard, and the same sizes and spacing on every page.
+- **The money left comes first.** Related totals share one card, and an amount is coloured only when it needs your attention.
+- **Easier help.** Search for what you want to do and follow short steps, or tap the **?** on a page to see the steps for that page.
+- **Fewer messages at once.** The reminder about a missing backup goes away as soon as you have made one, and optional messages wait for it.
+
+Your records, PIN, backups and settings stay as they are.
+
+> [!IMPORTANT]
+> Make a backup before you update. If you update from version 1.0.4 or older, that version can no longer open your records or new backups. If you use administrator access, update that computer as well.
+
+![Help with a search box and short steps](images/desktop/help.png)
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+**1.0.5**
 
 - **Public holidays with their own amount.** Enter what drivers send on each holiday, and change it whenever you need to. If one driver sent something different, change it on that day.
 - **Record money on any holiday.** It becomes a debt only when you say that money was due.
 - **A short tour** shows how the application works. You can skip it, and open it again from **More → Help and what's new**.
 - **First steps for new owners.** The list ticks itself off, from the first vehicle to the first recorded day.
 - **Reminders.** The application explains them, then asks whether you want notifications on the device.
-
-> [!IMPORTANT]
-> Make a backup before you update. Version 1.0.4 and older cannot open records or backups from 1.0.5. If you use administrator access, update that computer as well.
-
-Your records, PIN, backups and settings stay as they are.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 **1.0.4**
 
@@ -95,7 +104,7 @@ Amounts are in Kenya shillings and dates follow Nairobi time.
 
 ## Features
 
-The tour pictures show version 1.0.5 and the dashboard pictures version 1.0.4. The others come from version 1.0.0, so some screens now look different. Every name, registration and amount in them is invented.
+The pictures show version 1.0.6 in the dark theme. There is a light theme too. Every name, registration and amount in them is invented.
 
 ### Dashboard
 
@@ -125,7 +134,7 @@ The tour pictures show version 1.0.5 and the dashboard pictures version 1.0.4. T
 - Waive all or part of a debt, with a reason, without counting it as cash
 - Correct mistakes and see which other records are affected first
 
-![Review of a payment before it is saved](images/desktop/payment-review.png)
+![Recording a day when the driver paid more than was owed](images/desktop/payment-review.png)
 
 ### Vehicles and drivers
 
@@ -191,8 +200,8 @@ The same features fit a narrow screen. These images show the phone layout, captu
 
 | Platform | Requirements | Package |
 | --- | --- | --- |
-| Android | Android 7.0 or later | [vehicle-finance-1.0.5-android.apk](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.5/vehicle-finance-1.0.5-android.apk) (77 MB) |
-| Linux | 64-bit Intel or AMD computer with Ubuntu, Debian or a related system | [vehicle-finance-1.0.5-linux-x64.deb](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.5/vehicle-finance-1.0.5-linux-x64.deb) (12 MB) |
+| Android | Android 7.0 or later | [vehicle-finance-1.0.6-android.apk](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.6/vehicle-finance-1.0.6-android.apk) (77 MB) |
+| Linux | 64-bit Intel or AMD computer with Ubuntu, Debian or a related system | [vehicle-finance-1.0.6-linux-x64.deb](https://github.com/JBcollo1/finance-releases/releases/download/v1.0.6/vehicle-finance-1.0.6-linux-x64.deb) (12 MB) |
 | Windows | Not available yet | |
 
 Version 1.0.0 was tested on a Pixel 8a with Android 17 and on Ubuntu 26.04. Other devices and versions should work but have not been checked.
@@ -207,7 +216,7 @@ Version 1.0.0 was tested on a Pixel 8a with Android 17 and on Ubuntu 26.04. Othe
 
 ```sh
 cd ~/Downloads
-sudo apt install ./vehicle-finance-1.0.5-linux-x64.deb
+sudo apt install ./vehicle-finance-1.0.6-linux-x64.deb
 ```
 
 Open **Vehicle Finance** from the application menu, or run `vehicle-finance`. The computer needs a password store that supports Secret Service, such as GNOME Keyring.
@@ -251,8 +260,6 @@ New owners see this tour first:
 > Nobody can reset your recovery password. If you lose both the device and this password, the records cannot be recovered.
 
 ## Privacy and security
-
-![Security settings](images/desktop/settings.png)
 
 - **No account and no cloud database.** There is nothing to sign in to. Records stay on your device unless you make a backup, export a report or turn on delivery to a receiver.
 - **Encrypted records.** The database and its backups are encrypted. The key is kept in the protected storage of Android or Linux.
